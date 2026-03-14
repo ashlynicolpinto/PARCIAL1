@@ -1,0 +1,9 @@
+﻿{
+  "solution": {
+    "path": "..\\..\\RiderProjects\\Parcial 1\\Parcial 1.sln",
+    "projects": [
+      "Estudiante\\Estudiante.csproj",
+      "Parcial 1\\Parcial 1.csproj"
+    ]
+  }
+}
